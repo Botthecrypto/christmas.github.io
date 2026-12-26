@@ -27,6 +27,48 @@
     h1{
       font-size:20px;
     }
+        .dropdown {
+  position: absolute;
+      top:30px;
+      left:350px;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: rgb(22, 91, 51);
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 5px groove purple;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 180px;
+  border: 3px groove purple;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+.dropdown-content a {
+  color: rgb(22, 91, 51);
+  padding: 12px 16px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: lightgray;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
     </style>
   </head>
   <body>
@@ -66,5 +108,14 @@
       For softer cookies, pull them around 10 minutes. Larger cookies take slightly longer.<br>
     <strong>Step 8:</strong> Cool and Decorate: Let the cookies cool for about 5 minutes on the baking sheet, then move them to a wire rack to cool completely before decorating.
     </p>
+    </div>
+    <div class="dropdown">
+  <button class="dropbtn">🎄 More Pages ▼</button>
+
+  <div class="dropdown-content">
+    <a href="index.html">Home</a>
+    <a href="food.html">Recipes</a>
+  </div>
+</div>
   </body>  
 </html>
